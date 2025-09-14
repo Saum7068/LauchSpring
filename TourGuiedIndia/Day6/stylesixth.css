@@ -1,0 +1,25 @@
+ /* day6 */
+ /* Footer */
+ footer {
+     background: #222;
+     color: #bbb;
+     text-align: center;
+     padding: 20px;
+ }
+
+ footer p {
+     margin-bottom: 10px;
+     font-size: 0.9rem;
+ }
+
+ .footer-links a {
+     text-decoration: none;
+     color: #ffd700;
+     margin: 0 8px;
+     font-size: 0.9rem;
+     transition: color 0.3s;
+ }
+
+ .footer-links a:hover {
+     color: #fff;
+ }
